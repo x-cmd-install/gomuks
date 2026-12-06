@@ -14,12 +14,12 @@ x install gomuks
 
 ## Code insight
 
-Total: **93,137** lines of code across **419** files in the top 5 languages.
+Total: **93,146** lines of code across **419** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 33,473 | 0 | 0 | 9 |
-| Go | 27,306 | 2,623 | 2,883 | 166 |
+| Json | 33,481 | 0 | 0 | 9 |
+| Go | 27,307 | 2,623 | 2,883 | 166 |
 | Tsx | 14,769 | 1,816 | 745 | 114 |
 | TypeScript | 10,476 | 1,155 | 1,043 | 90 |
 | Css | 4,279 | 25 | 822 | 40 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.2611.1` (2026-11-18)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-05
 - **Assets in release**: 14
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 129 · **Open PRs**: 26 · **Closed issues**: 490 · **Open issues**: 64 · **Commits**: 2568
+- **Releases**: 24 · **Merged PRs**: 129 · **Open PRs**: 26 · **Closed issues**: 490 · **Open issues**: 64 · **Commits**: 2571
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-10 | 13 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-15 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-06 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-16 | 14 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for gomuks lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:22:48Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:14:13Z._
