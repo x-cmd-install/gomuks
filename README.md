@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,742 · **Forks**: 160 · **Open issues**: 554 · **Contributors**: 34
+- **Stars**: 1,742 · **Forks**: 160 · **Open issues**: 556 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 129 · **Open PRs**: 28 · **Closed issues**: 490 · **Open issues**: 64 · **Commits**: 2572
+- **Releases**: 24 · **Merged PRs**: 129 · **Open PRs**: 30 · **Closed issues**: 490 · **Open issues**: 66 · **Commits**: 2572
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 14 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for gomuks lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:07:02Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:11:51Z._
