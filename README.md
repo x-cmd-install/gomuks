@@ -14,11 +14,11 @@ x install gomuks
 
 ## Code insight
 
-Total: **93,326** lines of code across **419** files in the top 5 languages.
+Total: **93,288** lines of code across **419** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 33,481 | 0 | 0 | 9 |
+| Json | 33,443 | 0 | 0 | 9 |
 | Go | 27,307 | 2,623 | 2,883 | 166 |
 | Tsx | 14,848 | 1,816 | 744 | 114 |
 | TypeScript | 10,572 | 1,155 | 1,049 | 90 |
@@ -42,47 +42,47 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.2611.1` (2026-11-18)
-- **Last commit**: 2026-12-12
+- **Latest**: `v0.2612.0` (2026-12-16)
+- **Last commit**: 2026-12-16
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,742 · **Forks**: 160 · **Open issues**: 556 · **Contributors**: 34
+- **Stars**: 1,743 · **Forks**: 161 · **Open issues**: 557 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 129 · **Open PRs**: 30 · **Closed issues**: 490 · **Open issues**: 66 · **Commits**: 2572
+- **Releases**: 25 · **Merged PRs**: 129 · **Open PRs**: 30 · **Closed issues**: 491 · **Open issues**: 66 · **Commits**: 2573
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-26 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-18 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-21 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-23 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-28 | 15 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [gomuks-amd64](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-amd64) | 80.1 MiB | `other` |
-| [gomuks-arm](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-arm) | 76.7 MiB | `other` |
-| [gomuks-arm64](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-arm64) | 78.3 MiB | `other` |
-| [gomuks-darwin-arm64](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-darwin-arm64) | 77.8 MiB | `native/darwin/arm64` |
-| [gomuks-desktop-linux-amd64.deb](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-desktop-linux-amd64.deb) | 108.2 MiB | `native/linux/x64` |
-| [gomuks-desktop-linux-arm64.deb](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-desktop-linux-arm64.deb) | 102.2 MiB | `native/linux/arm64` |
-| [gomuks-desktop-macos-arm64.dmg](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-desktop-macos-arm64.dmg) | 138.8 MiB | `native/darwin/arm64` |
-| [gomuks-desktop-windows-amd64.exe](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-desktop-windows-amd64.exe) | 173.0 MiB | `native/win/x64` |
-| [gomuks-terminal-amd64](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-terminal-amd64) | 15.0 MiB | `other` |
-| [gomuks-terminal-arm](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-terminal-arm) | 14.3 MiB | `other` |
-| [gomuks-terminal-arm64](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-terminal-arm64) | 14.0 MiB | `other` |
-| [gomuks-terminal-darwin-arm64](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-terminal-darwin-arm64) | 14.3 MiB | `native/darwin/arm64` |
-| [gomuks-windows-amd64.exe](https://github.com/tulir/gomuks/releases/download/v0.2611.1/gomuks-windows-amd64.exe) | 80.5 MiB | `native/win/x64` |
-| [sha256sums.txt](https://github.com/tulir/gomuks/releases/download/v0.2611.1/sha256sums.txt) | 1.1 KiB | `other` |
+| [gomuks-amd64](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-amd64) | 80.7 MiB | `other` |
+| [gomuks-arm](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-arm) | 77.3 MiB | `other` |
+| [gomuks-arm64](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-arm64) | 79.0 MiB | `other` |
+| [gomuks-darwin-arm64](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-darwin-arm64) | 78.4 MiB | `native/darwin/arm64` |
+| [gomuks-desktop-linux-amd64.deb](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-desktop-linux-amd64.deb) | 108.5 MiB | `native/linux/x64` |
+| [gomuks-desktop-linux-arm64.deb](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-desktop-linux-arm64.deb) | 102.3 MiB | `native/linux/arm64` |
+| [gomuks-desktop-macos-arm64.dmg](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-desktop-macos-arm64.dmg) | 139.1 MiB | `native/darwin/arm64` |
+| [gomuks-desktop-windows-amd64.exe](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-desktop-windows-amd64.exe) | 173.4 MiB | `native/win/x64` |
+| [gomuks-terminal-amd64](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-terminal-amd64) | 15.1 MiB | `other` |
+| [gomuks-terminal-arm](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-terminal-arm) | 14.3 MiB | `other` |
+| [gomuks-terminal-arm64](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-terminal-arm64) | 14.0 MiB | `other` |
+| [gomuks-terminal-darwin-arm64](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-terminal-darwin-arm64) | 14.3 MiB | `native/darwin/arm64` |
+| [gomuks-windows-amd64.exe](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-windows-amd64.exe) | 81.2 MiB | `native/win/x64` |
+| [sha256sums.txt](https://github.com/tulir/gomuks/releases/download/v0.2612.0/sha256sums.txt) | 1.1 KiB | `other` |
 
 ## Improve this data
 
@@ -93,4 +93,4 @@ Install metadata for gomuks lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:38:40Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:27:54Z._
