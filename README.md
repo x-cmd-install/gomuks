@@ -14,14 +14,14 @@ x install gomuks
 
 ## Code insight
 
-Total: **93,704** lines of code across **423** files in the top 5 languages.
+Total: **93,719** lines of code across **423** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 33,443 | 0 | 0 | 9 |
-| Go | 27,333 | 2,623 | 2,883 | 166 |
+| Go | 27,346 | 2,623 | 2,885 | 166 |
 | Tsx | 15,059 | 1,846 | 755 | 116 |
-| TypeScript | 10,693 | 1,170 | 1,063 | 91 |
+| TypeScript | 10,695 | 1,170 | 1,063 | 91 |
 | Css | 4,338 | 25 | 834 | 41 |
 
 ## OpenSSF Scorecard
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 129 · **Open PRs**: 31 · **Closed issues**: 492 · **Open issues**: 66 · **Commits**: 2581
+- **Releases**: 25 · **Merged PRs**: 129 · **Open PRs**: 31 · **Closed issues**: 492 · **Open issues**: 66 · **Commits**: 2583
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 13 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 15 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -84,6 +84,21 @@ Lowest-scoring checks:
 | [gomuks-windows-amd64.exe](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-windows-amd64.exe) | 81.2 MiB | `native/win/x64` |
 | [sha256sums.txt](https://github.com/tulir/gomuks/releases/download/v0.2612.0/sha256sums.txt) | 1.1 KiB | `other` |
 
+## Distribution status
+
+Reported by **68** distros on [repology.org](https://repology.org/project/gomuks). **3** are ✅ on the latest upstream release, **61** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.3.1` | ⚠️ outdated |
+| Debian 14 | `0.3.1` | ⚠️ outdated |
+| Debian 13 | `0.3.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.3.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.3.0` | ⚠️ outdated |
+| Arch | `0.3.1` | ⚠️ outdated |
+| Void | `0.2612.0` | ⚠️ outdated |
+| Alpine edge | `0.3.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for gomuks lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gomuks` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +108,4 @@ Install metadata for gomuks lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:03:45Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:12:00Z._
