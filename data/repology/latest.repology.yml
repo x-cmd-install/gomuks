@@ -1,4 +1,15 @@
-- repo: nix_stable_25_11
+- repo: nix_stable_24_11
+  srcname: gomuks
+  visiblename: gomuks
+  version: 0.3.1
+  origversion: null
+  status: outdated
+  summary: A terminal based Matrix client written in Go
+  maintainers:
+    - nixpkgs@cvpetegem.be
+  licenses:
+    - AGPL-3.0-or-later
+- repo: nix_stable_26_05
   srcname: gomuks
   visiblename: gomuks
   version: 0.3.1
@@ -22,57 +33,6 @@
     - juw@posteo.de
   licenses:
     - AGPL-3.0-or-later
-- repo: pacstall
-  srcname: gomuks-deb
-  binname: gomuks-deb
-  visiblename: gomuks-deb
-  version: 0.3.1
-  origversion: 0.3.1-1
-  status: outdated
-  summary: A terminal based Matrix client written in Go
-  maintainers:
-    - y8bsbahy@anonaddy.me
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: gomuks
-  binnames:
-    - gomuks
-  visiblename: gomuks
-  version: 0.3.1
-  origversion: 0.3.1+ds-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - nilesh@debian.org
-    - tar@debian.org
-  categories:
-    - misc
-- repo: alpine_3_17
-  subrepo: community
-  srcname: gomuks
-  binname: gomuks-doc
-  visiblename: gomuks-doc
-  version: 0.2.4
-  origversion: 0.2.4-r13
-  status: outdated
-  summary: terminal-based Matrix client written in Go (documentation)
-  maintainers:
-    - juw@posteo.de
-  licenses:
-    - AGPL-3.0-or-later
-- repo: alpine_3_17
-  subrepo: community
-  srcname: gomuks
-  binname: gomuks
-  visiblename: gomuks
-  version: 0.2.4
-  origversion: 0.2.4-r13
-  status: outdated
-  summary: terminal-based Matrix client written in Go
-  maintainers:
-    - juw@posteo.de
-  licenses:
-    - AGPL-3.0-or-later
 - repo: alpine_3_18
   subrepo: community
   srcname: gomuks
@@ -110,6 +70,17 @@
   summary: terminal-based Matrix client written in Go (documentation)
   maintainers:
     - juw@posteo.de
+  licenses:
+    - AGPL-3.0-or-later
+- repo: nix_stable_25_05
+  srcname: gomuks
+  visiblename: gomuks
+  version: 0.3.1
+  origversion: null
+  status: outdated
+  summary: A terminal based Matrix client written in Go
+  maintainers:
+    - nixpkgs@cvpetegem.be
   licenses:
     - AGPL-3.0-or-later
 - repo: alpine_3_20
@@ -230,6 +201,43 @@
   licenses:
     - AGPL-3.0-or-later
 - repo: alpine_3_24
+  subrepo: community
+  srcname: gomuks
+  binname: gomuks-doc
+  visiblename: gomuks-doc
+  version: 0.3.1
+  origversion: 0.3.1-r18
+  status: outdated
+  summary: Terminal-based Matrix client written in Go (documentation)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - AGPL-3.0-or-later
+- repo: nix_stable_25_11
+  srcname: gomuks
+  visiblename: gomuks
+  version: 0.3.1
+  origversion: null
+  status: outdated
+  summary: Terminal based Matrix client written in Go
+  maintainers:
+    - nixpkgs@cvpetegem.be
+  licenses:
+    - AGPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: gomuks
+  binname: gomuks
+  visiblename: gomuks
+  version: 0.3.1
+  origversion: 0.3.1-r18
+  status: outdated
+  summary: Terminal-based Matrix client written in Go
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - AGPL-3.0-or-later
+- repo: alpine_3_25
   subrepo: community
   srcname: gomuks
   binname: gomuks-doc
@@ -313,17 +321,21 @@
     - nilesh@debian.org
   categories:
     - misc
-- repo: nix_stable_25_05
+- repo: debian_13
+  subrepo: trixie/main
   srcname: gomuks
+  binnames:
+    - gomuks
   visiblename: gomuks
   version: 0.3.1
-  origversion: null
+  origversion: 0.3.1+ds-1
   status: outdated
-  summary: A terminal based Matrix client written in Go
   maintainers:
-    - nixpkgs@cvpetegem.be
-  licenses:
-    - AGPL-3.0-or-later
+    - team+pkg-go@tracker.debian.org
+    - nilesh@debian.org
+    - tar@debian.org
+  categories:
+    - misc
 - repo: debian_14
   subrepo: forky/main
   srcname: gomuks
@@ -385,9 +397,9 @@
   srcname: net-im/gomuks
   binname: gomuks
   visiblename: net-im/gomuks
-  version: "26.10"
-  origversion: "26.10_2"
-  status: outdated
+  version: 26.12.0
+  origversion: null
+  status: newest
   summary: Web and Terminal Matrix client
   maintainers:
     - dereks@lifeofadishwasher.com
@@ -396,9 +408,30 @@
 - repo: gentoo_ovl_guru
   srcname: net-im/gomuks
   visiblename: net-im/gomuks
+  version: 26.11.1
+  origversion: null
+  status: outdated
+  summary: Matrix client written in Go
+  maintainers:
+    - cyber+gentoo@sysrq.in
+  licenses:
+    - AGPL-3+
+    - Apache-2.0
+    - BSD
+    - GPL-3+
+    - ISC
+    - MIT
+    - MPL-2.0
+    - OFL-1.1
+    - BSD-2
+  categories:
+    - net-im
+- repo: gentoo_ovl_guru
+  srcname: net-im/gomuks
+  visiblename: net-im/gomuks
   version: "26.07"
   origversion: 26.07-r1
-  status: outdated
+  status: legacy
   summary: Matrix client written in Go
   maintainers:
     - cyber+gentoo@sysrq.in
@@ -459,6 +492,27 @@
   visiblename: net-im/gomuks
   version: "26.07"
   origversion: 26.07-r1
+  status: legacy
+  summary: Matrix client written in Go
+  maintainers:
+    - cyber+gentoo@sysrq.in
+  licenses:
+    - AGPL-3+
+    - Apache-2.0
+    - BSD
+    - GPL-3+
+    - ISC
+    - MIT
+    - MPL-2.0
+    - OFL-1.1
+    - BSD-2
+  categories:
+    - net-im
+- repo: liguros_develop
+  srcname: net-im/gomuks
+  visiblename: net-im/gomuks
+  version: 26.11.1
+  origversion: null
   status: outdated
   summary: Matrix client written in Go
   maintainers:
@@ -534,28 +588,6 @@
     - nixpkgs@emily.moe
   licenses:
     - AGPL-3.0-or-later
-- repo: nix_stable_24_11
-  srcname: gomuks
-  visiblename: gomuks
-  version: 0.3.1
-  origversion: null
-  status: outdated
-  summary: A terminal based Matrix client written in Go
-  maintainers:
-    - nixpkgs@cvpetegem.be
-  licenses:
-    - AGPL-3.0-or-later
-- repo: nix_stable_26_05
-  srcname: gomuks
-  visiblename: gomuks
-  version: 0.3.1
-  origversion: null
-  status: outdated
-  summary: Terminal based Matrix client written in Go
-  maintainers:
-    - nixpkgs@cvpetegem.be
-  licenses:
-    - AGPL-3.0-or-later
 - repo: openbsd
   srcname: net/gomuks
   binname: gomuks
@@ -592,17 +624,16 @@
     - AGPL-3.0-only
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: gomuks
-  binname: gomuks
-  visiblename: gomuks
+- repo: pacstall
+  srcname: gomuks-deb
+  binname: gomuks-deb
+  visiblename: gomuks-deb
   version: 0.3.1
   origversion: 0.3.1-1
   status: outdated
   summary: A terminal based Matrix client written in Go
-  licenses:
-    - AGPL-3.0-or-later
+  maintainers:
+    - y8bsbahy@anonaddy.me
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: gomuks
@@ -650,7 +681,7 @@
   binname: gomuks
   visiblename: chat/gomuks
   version: 0.3.1
-  origversion: 0.3.1nb23
+  origversion: 0.3.1nb24
   status: outdated
   summary: Terminal Matrix client written in Go
   maintainers:
@@ -662,7 +693,7 @@
   binname: gomuks
   visiblename: chat/gomuks
   version: 0.3.1
-  origversion: 0.3.1nb24
+  origversion: 0.3.1nb25
   status: outdated
   summary: Terminal Matrix client written in Go
   maintainers:
@@ -739,8 +770,8 @@
   subrepo: extra
   srcname: gomuks
   visiblename: gomuks
-  version: 26.11.1
-  origversion: 26.11.1-1
+  version: 26.12.0
+  origversion: 26.12.0-1
   status: newest
   summary: A Matrix client written in Go
   maintainers:
@@ -749,27 +780,12 @@
   srcname: gomuks
   binname: gomuks
   visiblename: gomuks
-  version: "26.11"
+  version: 26.12.0
   origversion: null
-  status: outdated
+  status: newest
   summary: A terminal Matrix client written in Go
   maintainers:
     - termux@github
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: gomuks
-  binnames:
-    - gomuks
-  visiblename: gomuks
-  version: 0.3.0
-  origversion: 0.3.0-2build1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - gurkan@phys.ethz.ch
-    - nilesh@debian.org
-  categories:
-    - universe/misc
 - repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: gomuks
@@ -781,6 +797,21 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - gurkan@phys.ethz.ch
+    - nilesh@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: gomuks
+  binnames:
+    - gomuks
+  visiblename: gomuks
+  version: 0.3.0
+  origversion: 0.3.0-2build1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
     - gurkan@phys.ethz.ch
     - nilesh@debian.org
   categories:
@@ -863,20 +894,11 @@
   srcname: gomuks
   binname: gomuks
   visiblename: gomuks
-  version: 0.2610.0
-  origversion: 0.2610.0_1
+  version: 0.2612.0
+  origversion: 0.2612.0_1
   status: outdated
   summary: Matrix web-client written in Go
   maintainers:
-    - cat@thenight.club
+    - orphan@voidlinux.org
   licenses:
     - AGPL-3.0-or-later
-- repo: wikidata
-  srcname: Q104696560
-  visiblename: gomuks
-  version: 26.11.1
-  origversion: null
-  status: newest
-  summary: terminal-based Matrix client
-  licenses:
-    - GNU Affero General Public License, version 3.0 or later
