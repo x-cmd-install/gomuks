@@ -14,15 +14,15 @@ x install gomuks
 
 ## Code insight
 
-Total: **93,790** lines of code across **423** files in the top 5 languages.
+Total: **93,883** lines of code across **423** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 33,443 | 0 | 0 | 9 |
+| Json | 33,511 | 0 | 0 | 9 |
 | Go | 27,414 | 2,626 | 2,892 | 166 |
-| Tsx | 15,059 | 1,846 | 755 | 116 |
+| Tsx | 15,075 | 1,846 | 755 | 116 |
 | TypeScript | 10,698 | 1,170 | 1,063 | 91 |
-| Css | 4,338 | 25 | 834 | 41 |
+| Css | 4,347 | 25 | 836 | 41 |
 
 ## OpenSSF Scorecard
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.2612.0` (2026-12-16)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 - **Assets in release**: 14
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 130 · **Open PRs**: 31 · **Closed issues**: 493 · **Open issues**: 66 · **Commits**: 2588
+- **Releases**: 25 · **Merged PRs**: 130 · **Open PRs**: 31 · **Closed issues**: 493 · **Open issues**: 66 · **Commits**: 2590
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 13 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-26 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-05 | 15 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for gomuks lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:08:03Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:42:21Z._
