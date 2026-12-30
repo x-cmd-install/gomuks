@@ -1,42 +1,4 @@
-- repo: raspbian_testing
-  subrepo: main
-  srcname: gomuks
-  binnames:
-    - gomuks
-  visiblename: gomuks
-  version: 0.3.1
-  origversion: 0.3.1+ds-3
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - maytham@debian.org
-  categories:
-    - misc
-- repo: pkgsrc_2026_3
-  srcname: chat/gomuks
-  binname: gomuks
-  visiblename: chat/gomuks
-  version: 0.3.1
-  origversion: 0.3.1nb24
-  status: outdated
-  summary: Terminal Matrix client written in Go
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - chat
-- repo: pkgsrc_current
-  srcname: chat/gomuks
-  binname: gomuks
-  visiblename: chat/gomuks
-  version: 0.3.1
-  origversion: 0.3.1nb25
-  status: outdated
-  summary: Terminal Matrix client written in Go
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - chat
-- repo: manjaro_testing
+- repo: manjaro_unstable
   subrepo: extra
   srcname: gomuks
   binname: gomuks
@@ -47,17 +9,29 @@
   summary: A terminal based Matrix client written in Go
   licenses:
     - AGPL-3.0-or-later
-- repo: stalix
-  srcname: bin/go/muks
-  binname: bin/go/muks
-  visiblename: bin/go/muks
-  version: "26.10"
+- repo: nix_stable_24_05
+  srcname: gomuks
+  visiblename: gomuks
+  version: 0.3.0
   origversion: null
   status: outdated
+  summary: A terminal based Matrix client written in Go
   maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
+    - nixpkgs@cvpetegem.be
+    - nixpkgs@emily.moe
+  licenses:
+    - AGPL-3.0-or-later
+- repo: nix_stable_24_11
+  srcname: gomuks
+  visiblename: gomuks
+  version: 0.3.1
+  origversion: null
+  status: outdated
+  summary: A terminal based Matrix client written in Go
+  maintainers:
+    - nixpkgs@cvpetegem.be
+  licenses:
+    - AGPL-3.0-or-later
 - repo: alpine_3_18
   subrepo: community
   srcname: gomuks
@@ -82,17 +56,6 @@
   summary: terminal-based Matrix client written in Go (documentation)
   maintainers:
     - juw@posteo.de
-  licenses:
-    - AGPL-3.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: gomuks
-  binname: gomuks
-  visiblename: gomuks
-  version: 0.3.1
-  origversion: 0.3.1-1
-  status: outdated
-  summary: A terminal based Matrix client written in Go
   licenses:
     - AGPL-3.0-or-later
 - repo: alpine_3_19
@@ -212,17 +175,6 @@
     - cielesti@protonmail.com
   licenses:
     - AGPL-3.0-or-later
-- repo: stalix_dev
-  srcname: bin/go/muks
-  binname: bin/go/muks
-  visiblename: bin/go/muks
-  version: "26.10"
-  origversion: null
-  status: outdated
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: alpine_3_23
   subrepo: community
   srcname: gomuks
@@ -446,9 +398,9 @@
 - repo: gentoo_ovl_guru
   srcname: net-im/gomuks
   visiblename: net-im/gomuks
-  version: 26.11.1
+  version: 26.12.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Matrix client written in Go
   maintainers:
     - cyber+gentoo@sysrq.in
@@ -467,8 +419,8 @@
 - repo: gentoo_ovl_guru
   srcname: net-im/gomuks
   visiblename: net-im/gomuks
-  version: "26.07"
-  origversion: 26.07-r1
+  version: 26.11.1
+  origversion: null
   status: legacy
   summary: Matrix client written in Go
   maintainers:
@@ -497,36 +449,6 @@
   maintainers:
     - team+pkg-go@tracker.debian.org
     - maytham@debian.org
-  categories:
-    - misc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: gomuks
-  binnames:
-    - gomuks
-  visiblename: gomuks
-  version: 0.3.1
-  origversion: 0.3.1+ds-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - nilesh@debian.org
-    - tar@debian.org
-  categories:
-    - net
-- repo: raspbian_stable
-  subrepo: main
-  srcname: gomuks
-  binnames:
-    - gomuks
-  visiblename: gomuks
-  version: 0.3.1
-  origversion: 0.3.1+ds-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - nilesh@debian.org
-    - tar@debian.org
   categories:
     - misc
 - repo: liguros_stable
@@ -558,8 +480,8 @@
 - repo: liguros_develop
   srcname: net-im/gomuks
   visiblename: net-im/gomuks
-  version: "26.07"
-  origversion: 26.07-r1
+  version: 26.11.1
+  origversion: null
   status: legacy
   summary: Matrix client written in Go
   maintainers:
@@ -579,9 +501,9 @@
 - repo: liguros_develop
   srcname: net-im/gomuks
   visiblename: net-im/gomuks
-  version: 26.11.1
+  version: 26.12.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Matrix client written in Go
   maintainers:
     - cyber+gentoo@sysrq.in
@@ -622,27 +544,15 @@
   summary: A terminal based Matrix client written in Go
   licenses:
     - AGPL-3.0-or-later
-- repo: nix_stable_24_05
+- repo: manjaro_testing
+  subrepo: extra
   srcname: gomuks
-  visiblename: gomuks
-  version: 0.3.0
-  origversion: null
-  status: outdated
-  summary: A terminal based Matrix client written in Go
-  maintainers:
-    - nixpkgs@cvpetegem.be
-    - nixpkgs@emily.moe
-  licenses:
-    - AGPL-3.0-or-later
-- repo: nix_stable_24_11
-  srcname: gomuks
+  binname: gomuks
   visiblename: gomuks
   version: 0.3.1
-  origversion: null
+  origversion: 0.3.1-1
   status: outdated
   summary: A terminal based Matrix client written in Go
-  maintainers:
-    - nixpkgs@cvpetegem.be
   licenses:
     - AGPL-3.0-or-later
 - repo: nix_stable_25_05
@@ -725,7 +635,7 @@
   maintainers:
     - y8bsbahy@anonaddy.me
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: gomuks
   binnames:
     - gomuks
@@ -740,7 +650,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: gomuks
   binnames:
     - gomuks
@@ -766,6 +676,96 @@
     - pkgsrc-users@netbsd.org
   categories:
     - chat
+- repo: pkgsrc_2026_3
+  srcname: chat/gomuks
+  binname: gomuks
+  visiblename: chat/gomuks
+  version: 0.3.1
+  origversion: 0.3.1nb24
+  status: outdated
+  summary: Terminal Matrix client written in Go
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - chat
+- repo: pkgsrc_current
+  srcname: chat/gomuks
+  binname: gomuks
+  visiblename: chat/gomuks
+  version: 0.3.1
+  origversion: 0.3.1nb25
+  status: outdated
+  summary: Terminal Matrix client written in Go
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - chat
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: gomuks
+  binnames:
+    - gomuks
+  visiblename: gomuks
+  version: 0.3.1
+  origversion: 0.3.1+ds-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - nilesh@debian.org
+    - tar@debian.org
+  categories:
+    - net
+- repo: raspbian_stable
+  subrepo: main
+  srcname: gomuks
+  binnames:
+    - gomuks
+  visiblename: gomuks
+  version: 0.3.1
+  origversion: 0.3.1+ds-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - nilesh@debian.org
+    - tar@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: gomuks
+  binnames:
+    - gomuks
+  visiblename: gomuks
+  version: 0.3.1
+  origversion: 0.3.1+ds-3
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - maytham@debian.org
+  categories:
+    - misc
+- repo: stalix
+  srcname: bin/go/muks
+  binname: bin/go/muks
+  visiblename: bin/go/muks
+  version: "26.10"
+  origversion: null
+  status: outdated
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/go/muks
+  binname: bin/go/muks
+  visiblename: bin/go/muks
+  version: "26.10"
+  origversion: null
+  status: outdated
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: starkos
   subrepo: extra
   srcname: gomuks
@@ -787,21 +787,6 @@
   maintainers:
     - termux@github
 - repo: ubuntu_24_04
-  subrepo: noble-updates/universe
-  srcname: gomuks
-  binnames:
-    - gomuks
-  visiblename: gomuks
-  version: 0.3.0
-  origversion: 0.3.0-2ubuntu0.24.04.3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - gurkan@phys.ethz.ch
-    - nilesh@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: gomuks
   binnames:
@@ -812,6 +797,21 @@
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
+    - gurkan@phys.ethz.ch
+    - nilesh@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble-updates/universe
+  srcname: gomuks
+  binnames:
+    - gomuks
+  visiblename: gomuks
+  version: 0.3.0
+  origversion: 0.3.0-2ubuntu0.24.04.3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - gurkan@phys.ethz.ch
     - nilesh@debian.org
   categories:
