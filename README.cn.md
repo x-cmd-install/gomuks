@@ -14,12 +14,12 @@ x install gomuks
 
 ## 代码洞察
 
-合计: **94,333** 行代码（覆盖前 5 种语言、共 **423** 个文件）。
+合计: **96,382** 行代码（覆盖前 5 种语言、共 **426** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Json | 33,511 | 0 | 0 | 9 |
-| Go | 27,652 | 2,634 | 2,902 | 166 |
+| Go | 29,687 | 2,815 | 3,077 | 169 |
 | Tsx | 15,075 | 1,846 | 755 | 116 |
 | TypeScript | 10,700 | 1,170 | 1,063 | 91 |
 | Css | 4,347 | 25 | 836 | 41 |
@@ -43,27 +43,27 @@ x install gomuks
 ## 发布
 
 - **最新版本**: `v0.2612.0` (2026-12-16)
-- **最近提交**: 2026-12-29
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 1,745 · **Fork**: 162 · **开放 issue**: 559 · **贡献者**: 36
+- **Star**: 1,744 · **Fork**: 162 · **开放 issue**: 560 · **贡献者**: 36
 
 ## 累计统计
 
-- **发布数**: 25 · **已合并 PR**: 135 · **开放 PR**: 24 · **已关闭 issue**: 495 · **开放 issue**: 64 · **提交数**: 2597
+- **发布数**: 25 · **已合并 PR**: 136 · **开放 PR**: 24 · **已关闭 issue**: 495 · **开放 issue**: 65 · **提交数**: 2598
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-04 | 13 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-09 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-05 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-10 | 15 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -84,21 +84,6 @@ x install gomuks
 | [gomuks-windows-amd64.exe](https://github.com/tulir/gomuks/releases/download/v0.2612.0/gomuks-windows-amd64.exe) | 81.2 MiB | `native/win/x64` |
 | [sha256sums.txt](https://github.com/tulir/gomuks/releases/download/v0.2612.0/sha256sums.txt) | 1.1 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/gomuks) 上共有 **69** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**59** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.3.1` | ⚠️ outdated |
-| Debian 14 | `0.3.1` | ⚠️ outdated |
-| Debian 13 | `0.3.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.3.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.3.0` | ⚠️ outdated |
-| Arch | `0.3.1` | ⚠️ outdated |
-| Void | `0.2612.0` | ⚠️ outdated |
-| Alpine edge | `0.3.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 gomuks 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gomuks` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +93,4 @@ gomuks 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:21:26Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:24:35Z._
